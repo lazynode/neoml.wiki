@@ -17,3 +17,13 @@
     <instruction opcode="convert" operand="28" />
 </lazy>
 ```
+
+```xml
+<?xml-model href="https://neoburger.blob.core.windows.net/neoml/lazy.xsd"?>
+<lazy xmlns="Assembly">
+    <literal type="int" val="3" />
+    <literal type="int" val="2" />
+    <instruction opcode="swap" />
+    <instruction opcode="sub" />
+</lazy>
+```
