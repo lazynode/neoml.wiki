@@ -52,3 +52,21 @@ an example of stack instructions
     <instruction opcode="sub" />
 </lazy>
 ```
+
+# slot
+
+use slots as parameters or local variables, slots must be initialized before using, the first byte of oprand is local slots' size, the second is parameter slots' size
+
+you can only store and load data to/from the loc0 slot because we only init a single local slot
+
+```xml
+
+<lazy xmlns="Assembly">
+    <instruction opcode="initslot" operand="0100" />
+    <int val="3"/>
+    <int val="2"/>
+    <instruction opcode="add" />
+    <instruction opcode="stloc0" />
+    <instruction opcode="ldloc0" />
+</lazy>
+```
