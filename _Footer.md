@@ -1,2 +1,2 @@
-<div align="center"><small>©2022 **Lazynode**, a community focused on fundamental technical research of neo economy </small> </div>
+<div align="center"><small>©2022 <strong>Lazynode</strong>, a community focused on fundamental technical research of neo economy </small> </div>
 <div align="center"> <a href="https://lazynode.github.io/neoml/">Linting</a> <a href="https://github.com/lazynode/Tanya">Tanya</a> <a href="https://lazynode.github.io/">Lazynode</a></div>
