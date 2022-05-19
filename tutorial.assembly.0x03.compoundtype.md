@@ -36,7 +36,7 @@ you can explicitly specify the size (if not it will be inferred from the count o
 
 wrap each key value pair inside a `lazy` node because the size will be inferred from the count of the inner nodes
 
-also remember wrap the non-value `node` inside the `lazy` node to correct the size inference.
+also remember wrap the non-value node like `tag` inside the `lazy` node to correct the size inference.
 
 ```xml
 <lazy xmlns="Assembly">
