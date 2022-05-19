@@ -1,0 +1,7 @@
+  * [Home](https://github.com/lazynode/neoml/wiki/Home)
+  * [tutorial](https://github.com/lazynode/neoml/wiki/tutorial)
+    * [assembly](https://github.com/lazynode/neoml/wiki/tutorial.assembly)
+        * [helloworld](https://github.com/lazynode/neoml/wiki/tutorial.assembly.0x01.helloworld)
+        * [instruction](https://github.com/lazynode/neoml/wiki/tutorial.assembly.0x02.instruction)
+        * [compoundtype](https://github.com/lazynode/neoml/wiki/tutorial.assembly.0x03.compoundtype)
+        * [controlflow](https://github.com/lazynode/neoml/wiki/tutorial.assembly.0x04.controlflow)
