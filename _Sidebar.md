@@ -5,3 +5,4 @@
         * [instruction](https://github.com/lazynode/neoml/wiki/tutorial.assembly.0x02.instruction)
         * [compoundtype](https://github.com/lazynode/neoml/wiki/tutorial.assembly.0x03.compoundtype)
         * [controlflow](https://github.com/lazynode/neoml/wiki/tutorial.assembly.0x04.controlflow)
+        * [contract](https://github.com/lazynode/neoml/wiki/tutorial.assembly.0x05.contract)
