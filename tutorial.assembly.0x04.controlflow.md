@@ -44,5 +44,17 @@ the `cond` can be null or one of `if`/`ifnot`/`gt`/`ge`/`lt`/`le`/`eq`/`ne` and 
 
 # loop
 
+only `dowhile` is provided in assembly language pack
+
 ```xml
+<lazy xmlns="Assembly">
+    <literal type="int" val="5" />
+    <dowhile>
+        <literal type="string" val="hello" />
+        <instruction opcode="swap" />
+        <instruction opcode="dec" />
+        <instruction opcode="dup" />
+    </dowhile>
+    <instruction opcode="drop" />
+</lazy>
 ```
