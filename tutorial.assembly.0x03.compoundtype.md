@@ -7,10 +7,10 @@ although you are allowed to use native instructions like `<instruction opcode="p
 ```xml
 <lazy xmlns="Assembly">
     <compound>
-        <literal type="string" val="hahahaha" />
-        <literal type="int" val="12345" />
-        <literal type="bytes" val="5f6f7f" />
-        <literal type="bool" val="true" />
+        <string val="hahahaha"/>
+        <int val="12345"/>
+        <bytes val="5f6f7f"/>
+        <bool val="true"/>
     </compound>
 </lazy>
 ```
@@ -24,10 +24,10 @@ you can explicitly specify the size (if not it will be inferred from the count o
 ```xml
 <lazy xmlns="Assembly">
     <compound type="struct" size="4">
-        <literal type="string" val="hahahaha" />
-        <literal type="int" val="12345" />
-        <literal type="bytes" val="5f6f7f" />
-        <literal type="bool" val="true" />
+        <string val="hahahaha"/>
+        <int val="12345"/>
+        <bytes val="5f6f7f"/>
+        <bool val="true"/>
     </compound>
 </lazy>
 ```
@@ -42,17 +42,17 @@ also remember wrap the non-value node like `tag` inside the `lazy` node to corre
 <lazy xmlns="Assembly">
     <compound type="map">
         <lazy>
-            <literal type="int" val="12345" />
-            <literal type="string" val="odd" />
+            <int val="12345"/>
+            <string val="odd"/>
         </lazy>
         <lazy>
-            <literal type="int" val="67890" />
-            <literal type="string" val="even" />
+            <int val="67890"/>
+            <string val="even"/>
         </lazy>
         <lazy>
             <tag name="zero" />
-            <literal type="int" val="0" />
-            <literal type="string" val="even" />
+            <int val="0"/>
+            <string val="even"/>
         </lazy>
     </compound>
 </lazy>

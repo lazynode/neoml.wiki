@@ -4,13 +4,13 @@ let's start at a simplest example
 
 ```xml
 <lazy xmlns="Assembly">
-    <literal type="string" val="Hello, world!" />
+    <string val="Hello, world!"/>
 </lazy>
 ```
 
 note neoml must be written in xml form and the root node must be `lazy` with namespace `Assembly`
 
-`literal` node pushes a literal value into the stack
+`string` node pushes a string literal value into the stack
 
 type the code above into `helloworld.xml` and execute `cat helloworld.xml | neoml` to see the hex encoded script output
 
@@ -18,15 +18,25 @@ type the code above into `helloworld.xml` and execute `cat helloworld.xml | neom
 > 
 > run the generated script through `invokescript` rpc method of neo nodes.
 
-# literal
+# literals
 
-also you can use `literal` to push other literal values into the stack
+you can also use other literal elements to push specific typed values into the stack
 
 ```xml
 <lazy xmlns="Assembly">
-    <literal type="int" val="123456" />
+    <int val="123456"/>
 </lazy>
 ```
+
+try these different literals
+
+- int
+- bool
+- string
+- bytes
+- null
+- hash160
+- hash256
 
 # push instruction
 

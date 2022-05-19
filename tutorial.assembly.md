@@ -4,3 +4,5 @@
 - [0x02.instruction](tutorial.assembly.0x02.instruction)
 - [0x03.compoundtype](tutorial.assembly.0x03.compoundtype)
 - [0x04.controlflow](tutorial.assembly.0x04.controlflow)
+
+there are lots of more complicated cases in [examples](https://github.com/dusmart/neoml/tree/dev_contract/examples)

@@ -6,13 +6,13 @@ the `cond` can be null or one of `if`/`ifnot`/`gt`/`ge`/`lt`/`le`/`eq`/`ne` and 
 
 ```xml
 <lazy xmlns="Assembly">
-    <literal type="int" val="0" />
-    <literal type="bool" val="true" />
+    <int val="0"/>
+    <bool val="true"/>
     <goto target="flag" />
-    <literal type="int" val="2" />
+    <int val="2"/>
     <tag name="flag" />
     <goto cond="if" target="end" />
-    <literal type="int" val="3" />
+    <int val="3"/>
     <tag name="end" />
 </lazy>
 ```
@@ -27,17 +27,17 @@ the `cond` can be null or one of `if`/`ifnot`/`gt`/`ge`/`lt`/`le`/`eq`/`ne` and 
 
 ```xml
 <lazy xmlns="Assembly">
-    <literal type="int" val="0" />
-    <literal type="bool" val="true" />
+    <int val="0"/>
+    <bool val="true"/>
     <skip>
-        <literal type="int" val="1" />
+        <int val="1"/>
     </skip>
     <if>
-        <literal type="int" val="2" />
-        <literal type="int" val="0" />
+        <int val="2"/>
+        <int val="0"/>
     </if>
     <unless>
-        <literal type="int" val="3" />
+        <int val="3"/>
     </unless>
 </lazy>
 ```
@@ -48,9 +48,9 @@ only `dowhile` is provided in assembly language pack
 
 ```xml
 <lazy xmlns="Assembly">
-    <literal type="int" val="5" />
+    <int val="5"/>
     <dowhile>
-        <literal type="string" val="hello" />
+        <string val="hello"/>
         <instruction opcode="swap" />
         <instruction opcode="dec" />
         <instruction opcode="dup" />
